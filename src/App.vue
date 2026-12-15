@@ -25,7 +25,7 @@ const auth = useAuthStore()
       </p>
       <ol class="flex list-decimal flex-col gap-2 pl-5 text-sm text-muted">
         <li>
-          Copy
+          Rename
           <code class="rounded-md border border-line bg-card px-2 py-1 font-mono text-xs text-ink"
             >.env.example</code
           >
